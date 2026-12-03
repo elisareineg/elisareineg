@@ -29,38 +29,46 @@ In my free time, I love going to the gym, hiking, and boxing. I've also been a h
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,typescript,c,bash" alt="Languages" height="48" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="48" style="vertical-align: middle;" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="48" height="48" />
 </p>
 
 ### AI / ML
 
 <p>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/BERT-FF4B91?style=for-the-badge" alt="BERT" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SHAP-8E44AD?style=for-the-badge" alt="SHAP" />
-  <img src="https://img.shields.io/badge/Logistic_Regression-FF6F61?style=for-the-badge" alt="Logistic Regression" />
-  <img src="https://img.shields.io/badge/Random_Forest-2E8B57?style=for-the-badge" alt="Random Forest" />
-  <img src="https://img.shields.io/badge/Gradient_Boosting-1F6FEB?style=for-the-badge" alt="Gradient Boosting" />
+  <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" width="48" height="48" />
+  <img src="./assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="48" height="48" />
+  <img src="./assets/icons/pandas.svg" alt="Pandas" title="Pandas" width="48" height="48" />
 </p>
 
 ### Developer Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=githubactions,aws,fastapi,postgres,firebase,gcp,docker,mongodb,sqlite,figma" alt="Developer Technologies" height="48" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" height="48" style="vertical-align: middle;" />
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" title="Google Cloud" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48" />
 </p>
 
 ### Libraries / Frameworks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,express,spring" alt="Libraries and Frameworks" height="48" />
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" height="48" style="vertical-align: middle;" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" height="48" style="vertical-align: middle;" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48" />
 </p>
-
 
 ## Let's Connect!
 
