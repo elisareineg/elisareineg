@@ -52,6 +52,7 @@ In my free time, I love going to the gym, hiking, and boxing. I've also been a h
 <p>
   <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" title="Google Cloud" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=azure" alt="Azure" title="Azure" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="48" height="48" />
